@@ -1,2 +1,3 @@
+import abText_Validator from "./lib/abText_Validator.js";
 
-module.exports = require('./lib');
+export default abText_Validator;
